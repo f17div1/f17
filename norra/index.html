@@ -41,8 +41,8 @@
       <tr><th>Lag</th><th>Status</th><th>Erfarenhet</th><th class="arrow-col"></th></tr>
     </thead>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -55,7 +55,13 @@
         <td class="exp"><span class="status ok">Erfaret</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Brage">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Borde kunna bygga vidare på ett starkt 2026, även om de var svajigare under hösten.</div></td>
       </tr>
       
     </tbody>
@@ -80,7 +86,7 @@
       </tr>
       
       <tr class="comment-row" hidden>
-        <td colspan="4"><div class="comment-text">Starkt lag, spelade F17 Allsvenskan 2026</div></td>
+        <td colspan="4"><div class="comment-text">Starkt lag, spelade F17 Allsvenskan 2026. Oklart hur många spelare de behåller från det laget, men har några intressanta nyförvärv också.</div></td>
       </tr>
       
     </tbody>
@@ -148,8 +154,8 @@
       
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -162,7 +168,13 @@
         <td class="exp"><span class="status ok">Erfaret</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Islingby">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Oklart om de kommer köra med ett lag i 2027, och om det då blir ett fortsatt samarbete med Skogsbo-Avesta.</div></td>
       </tr>
       
     </tbody>
@@ -225,7 +237,7 @@
       </tr>
       
       <tr class="comment-row" hidden>
-        <td colspan="4"><div class="comment-text">Kommer från DJ-2/F2012</div></td>
+        <td colspan="4"><div class="comment-text">Kommer från DJ-2/F2012, blir ett spännande nytillskott till serien.</div></td>
       </tr>
       
     </tbody>
