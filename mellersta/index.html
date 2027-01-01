@@ -41,8 +41,8 @@
       <tr><th>Lag</th><th>Status</th><th>Erfarenhet</th><th class="arrow-col"></th></tr>
     </thead>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -55,7 +55,13 @@
         <td class="exp"><span class="status ok">Erfaret</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Bollstanäs">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Inte sett något om seriespel för 2027, men antar att de siktar mot att spela F17 igen?</div></td>
       </tr>
       
     </tbody>
@@ -85,8 +91,8 @@
       
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -96,16 +102,22 @@
           </span>
         </td>
         <td><span class="status likely">Trolig</span></td>
-        <td class="exp"><span class="status ok">Erfaret</span></td>
+        <td class="exp"><span class="status likely">Föryngring</span></td>
         <td class="arrow-col">
+          
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Karlberg">▼</button>
           
         </td>
       </tr>
       
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Inte sett det spikat att de spelar F17 div 1 2027, men ser det som troligt. Många spelare som roteras upp från BK:s F16-lag.</div></td>
+      </tr>
+      
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -118,7 +130,13 @@
         <td class="exp"><span class="status ok">Erfaret</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Karlslund">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Har en del nyförvärv. Kan de och ett år äldre trupp ge en högre placering i tabellen 2027?</div></td>
       </tr>
       
     </tbody>
@@ -143,7 +161,7 @@
       </tr>
       
       <tr class="comment-row" hidden>
-        <td colspan="4"><div class="comment-text">Bygger framförallt på MHFF:s F2011-lag, som vann F2011-1A 2026</div></td>
+        <td colspan="4"><div class="comment-text">Bygger framförallt på MHFF:s F2011-lag, som vann F2011-1A 2026. Har varit aktiva med träningsmatcher mot F17 motstånd, bör kunna hantera nivån bra.</div></td>
       </tr>
       
     </tbody>
@@ -223,8 +241,8 @@
       
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -234,10 +252,16 @@
           </span>
         </td>
         <td><span class="status likely">Trolig</span></td>
-        <td class="exp"><span class="status ok">Erfaret</span></td>
+        <td class="exp"><span class="status likely">Föryngring</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Skiljebo">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Inte sett det bekräftat att de spelar F17 div 1 även 2027, men ser det som troligt. Har en del nya spelare och ny huvudtränare.</div></td>
       </tr>
       
     </tbody>
@@ -267,8 +291,8 @@
       
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -278,10 +302,16 @@
           </span>
         </td>
         <td><span class="status ok">Säker</span></td>
-        <td class="exp"><span class="status ok">Erfaret</span></td>
+        <td class="exp"><span class="status likely">Föryngring</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Spånga">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Flertalet 09:or förra säsongen, behöver föryngra och fasa in fler yngre spelare? Bör ändå kunna upprätthålla en stabil trupp.</div></td>
       </tr>
       
     </tbody>
@@ -331,13 +361,13 @@
       </tr>
       
       <tr class="comment-row" hidden>
-        <td colspan="4"><div class="comment-text">Bygger framförallt på Sumpans F2011-lag. Spelade F2011-1A 2026</div></td>
+        <td colspan="4"><div class="comment-text">Bygger framförallt på Sumpans F2011-lag. Spelade F2011-1A 2026. Kan bli en tuff första säsong?</div></td>
       </tr>
       
     </tbody>
     
-    <tbody class="team-group">
-      <tr class="team-row">
+    <tbody class="team-group has-comment">
+      <tr class="team-row" onclick="toggleComment(this)">
         <td class="team-cell">
           <span class="team">
             
@@ -350,7 +380,13 @@
         <td class="exp"><span class="status ok">Erfaret</span></td>
         <td class="arrow-col">
           
+          <button type="button" class="arrow-btn" aria-expanded="false" aria-label="Visa kommentar för Västerås">▼</button>
+          
         </td>
+      </tr>
+      
+      <tr class="comment-row" hidden>
+        <td colspan="4"><div class="comment-text">Lär bli ett topplag även 2027, kom trea efter uppflyttade Örebro och Sollentuna förra säsongen.</div></td>
       </tr>
       
     </tbody>
@@ -375,7 +411,7 @@
       </tr>
       
       <tr class="comment-row" hidden>
-        <td colspan="4"><div class="comment-text">Vann DJ-2B 2026. Ska enligt deras lagsida spela F17 2027, men oklar om de menar F17 div 1? Eller om de väljer att gå upp till exempelvis DJ-1B?</div></td>
+        <td colspan="4"><div class="comment-text">Vann DJ-2B 2026. Ska enligt deras lagsida spela F17 2027, men oklar om de menar F17 div 1? Eller om de väljer att gå upp till exempelvis DJ-1B? Väldigt osäker kring detta lag.</div></td>
       </tr>
       
     </tbody>
